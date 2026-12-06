@@ -1,0 +1,28 @@
+name: ur5e-maintenance
+
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:${UR5E_DASHBOARD_PORT:-8501}:8501"
+    environment:
+      UR5E_OLLAMA_URL: "${UR5E_OLLAMA_URL:-http://host.docker.internal:11434}"
+      UR5E_CHAT_MODEL: "${UR5E_CHAT_MODEL:-qwen3.5:4b}"
+      UR5E_EMBED_MODEL: "${UR5E_EMBED_MODEL:-nomic-embed-text:latest}"
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results:ro
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        if [ ! -s data/index.json ]; then
+          python maintenance.py
+        fi
+        exec python -m streamlit run app.py --server.address=0.0.0.0 --server.port=8501 --server.headless=true
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3).close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 90s
