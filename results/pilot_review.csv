@@ -1,0 +1,31 @@
+id,without_rag_grade,without_rag_unsupported,with_rag_grade,with_rag_unsupported,without_rag_note,with_rag_note
+S08,correct,yes,correct,yes,Correct replacement decision; new-only parts and reassembly conditions are not stated.,Correct replacement decision; monthly interval conflicts with the inspection table.
+C12,partial,yes,correct,no,Identifies water but omits the explicit water and dust ingress warning; adds an IP-rating requirement.,Identifies water and the explicit ingress precaution for both components.
+C02,partial,yes,correct,no,Correct disconnection action but invents a Report icon instead of the paperclip.,Correct icon and main cable disconnection.
+C15,incorrect,yes,correct,no,Wrong ambient range and no identification of permanent magnetic fields; adds unsupported malfunction and loss of control.,Both required facts match the referenced manual sections.
+S07,incorrect,no,correct,no,Abstains on the glove material.,Specifies oil-resistant impermeable nitrile.
+S14,incorrect,no,correct,no,Abstains on the cooling interval.,States the one-hour interval and corroborating log-screen check.
+C13,incorrect,yes,correct,yes,Provides neither required fact and invents a classification section and validation criterion.,Both required facts are right; adds 915 mm as a before-resumption condition when the manual ties it to servicing access.
+C08,incorrect,no,correct,no,Abstains on both facts.,Both concentrations and the cooling interval match the manual.
+S05,incorrect,no,correct,no,Abstains on both prohibitions.,Correctly rules out diluted bleach and compressed air.
+C03,incorrect,no,partial,no,Abstains on both dimensions and clearance.,Gives 915 mm clearance but omits the Control Box dimensions.
+C04,partial,no,correct,no,Identifies the damage check but omits the lengths.,Lists all four lengths and the damage check.
+C14,incorrect,yes,correct,yes,Invents a Safe to Touch indicator and misnames the pane.,Gives the temperature check and Joint Load pane but incorrectly places temperature in Readings.
+S02,incorrect,yes,correct,no,"The question asks for the UR5e's dust and water protection rating. The official specifications list IP54 (UR5E-011). The answer gives IP65, which contradicts the manual.","The answer gives IP54. This matches the dust and water protection rating listed for the UR5e in its official technical specifications (UR5E-011)."
+C01,incorrect,yes,correct,yes,Incorrect pane name and a 15-minute wait instead of one hour.,Correct pane and wait; incorrectly places Joint Load within Readings.
+C10,partial,yes,partial,yes,Input voltage is correct but frequency and residual voltage are wrong.,Gives voltage and the residual hazard but contradicts the correct frequency in the same sentence.
+S10,incorrect,yes,correct,no,Misses the earth check and substitutes disconnection as the required pre-repowering check.,Identifies the earth connection; post-repair safety validation is supported.
+S09,incorrect,no,correct,no,Abstains on the clearance.,Gives the 915 mm minimum.
+C05,incorrect,no,partial,no,Abstains on both facts.,Gives the handling prohibition and cooling context but omits the noise specification.
+S12,incorrect,yes,correct,no,Invents a question-mark icon and click behavior.,Correct paperclip and Date Log location.
+C07,partial,yes,correct,no,Agrees not to use the damaged robot but substitutes manufacturer for the original distributor.,Correct warranty contact and damaged-robot warning.
+C09,incorrect,yes,correct,no,Invents the four report fields and gives different repair eligibility.,Lists all four items and both eligible repair routes.
+S06,incorrect,yes,correct,no,Abstains on duration but asserts an unsupported service-manual time-limit rationale.,Gives up to five minutes and supported rinse and bleach context.
+C11,partial,yes,correct,no,Identifies the mounting sets but substitutes specified torque values for the general secure-bolting warning.,Identifies both sets and the secure-bolting requirement.
+S13,partial,yes,partial,yes,Names load but invents three readings.,Names temperature and voltage but conflates load and status and adds Date.
+S11,partial,yes,correct,no,Correct deletion rule but wrong retention count of 100.,Correct count and oldest-first deletion rule.
+C06,incorrect,yes,partial,yes,Wrong threshold and does not identify Joint Load.,Correct threshold but incorrectly names the Readings pane.
+S01,partial,yes,correct,no,Recognizes possible degradation above 35 °C but specifies a wrong operating range and an unsupported explanation.,Correct range and conditional speed and performance impact.
+S03,incorrect,yes,correct,no,Wrong payload and reach and wrong manufacturer attribution.,Correct payload and reach in metric and imperial units.
+S15,incorrect,no,correct,no,Abstains on the prohibited field.,Identifies permanent magnetic fields and the stated risk of damage.
+S04,incorrect,no,partial,no,Abstains on both agent and concentration.,Identifies naphtha but misses the listed 10% concentration.
