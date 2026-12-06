@@ -76,3 +76,9 @@ Presentation captures are in `screenshots/`. Use the completed Research Results 
 In the dashboard, open **Research Results → Overview** for statistics or **Answer Review** to compare the first pair for a benchmark question. Review cards show the answer, grade, unsupported-claim flag, and note. Expand a manual passage to read the retrieved text and open its original source.
 
 The **Knowledge Base** table lists indexed passages with their manual section, topic and source link. Use the search field to filter the table and **Read a full passage** to open the indexed text.
+
+## Author
+
+**Ta Anh Tuan**
+
+Course: M513 – Research Seminar
