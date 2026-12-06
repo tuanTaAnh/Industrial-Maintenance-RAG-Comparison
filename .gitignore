@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+.DS_Store
+data/index.json
+results/summary.json
+results/pilot_predictions.jsonl
